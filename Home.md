@@ -38,3 +38,4 @@ After everything is setup, open a terminal from your catkin workspace and type t
 ``` 
 catkin_make
 ```    
+This will install the ROS package in your catkin workspace.
