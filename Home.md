@@ -1,4 +1,5 @@
-**Pocketsphinx** is a lightweight speech recognition engine, specifically tuned for handheld and mobile devices. It is one of Carnegie Mellon University's open source large vocabulary, speaker-independent continuous speech recognition engine.  
+**Pocketsphinx** is an open source lightweight speech recognition engine, specifically tuned for handheld and mobile devices. It supports command and control, small and large vocabulary speaker-independent continuous speech recognition.
+  
 This repository is the ROS package for pocketsphinx which aims to provide ROS users with the same capabilities as offered by the original pocketsphinx.  
   
 ## Resources  
@@ -20,7 +21,7 @@ This repository is the ROS package for pocketsphinx which aims to provide ROS us
     sudo apt-get install libasound-dev
     sudo apt-get install python-pyaudio
     ```
-2) Install pocketsphinx: You will need to have pip pre-installed for this to work
+2) Install pocketsphinx: 
     ```
     sudo pip install pocketsphinx
     ```
