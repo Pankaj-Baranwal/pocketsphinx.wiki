@@ -1,6 +1,6 @@
 Pocketsphinx supports keyword spotting mode where you can specify the keyword list to look for. The advantage of this mode is that you can specify a threshold for each keyword so that keyword can be detected in continuous speech. All other modes will try to detect the words from grammar even if you used words which are not in grammar. To find out what a template kwlist looks like, [click here.](https://github.com/Pankaj-Baranwal/pocketsphinx/blob/kinetic-devel/demo/voice_cmd.kwlist)  
   
-To test kws mode, use the launch file ```kws.launch``` with the following command:  
+**To test kws mode**, use the launch file ```kws.launch``` with the following command:  
 ```
 roslaunch pocketsphinx kws.launch dict:=voice_cmd.dic kws:=voice_cmd.kwlist input:=goforward.raw
 ```
