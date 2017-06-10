@@ -5,7 +5,9 @@ To test kws mode, use the launch file ```kws.launch``` with the following comman
 roslaunch pocketsphinx kws.launch dict:=voice_cmd.dic kws:=voice_cmd.kwlist input:=goforward.raw
 ```
 This will publish a topic ```kws_data``` which publishes the detected keywords.  
-The output can be viewed using the following command in a new terminal window:
+Please note that roslaunch creates its own ROS server if one is not already running. So, in case you need to run multiple nodes or ROS clients, you should keep ```roscore``` running in a separate terminal window.  
+  
+The output of this launch file can be viewed using the following command in a new terminal window:
 ```
 rostopic echo /kws_data
 ```
