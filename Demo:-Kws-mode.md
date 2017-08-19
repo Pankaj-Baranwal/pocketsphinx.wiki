@@ -15,7 +15,7 @@ If instead of using an audio file as input, you require to use your system's mic
 ```
 roslaunch pocketsphinx kws.launch dict:=/home/<your_user_name>/catkin_ws/src/pocketsphinx/demo/voice_cmd.dic kws:=/home/<your_user_name>/catkin_ws/src/pocketsphinx/demo/voice_cmd.kwlist
 ```
-Following arguments can be provided to this command:
+Following arguments can be provided to this command:  
 **dict**  
 Location(absolute path) of the dictionary. Dictionary contains the words which are used in the keyphrases along with their phonetics as used in the acoustic model.  
   
